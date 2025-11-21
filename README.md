@@ -1,4 +1,5 @@
 # Multi-Functional CLI Program in Go
+## Workshop do NeoCamp - Go Lang
 
 Este programa de linha de comando, desenvolvido em Go, fornece várias funcionalidades que o usuário pode escolher em um menu interativo.
 
@@ -160,14 +161,10 @@ type Person struct {
 
 ## Como Usar
 
-1. Compile o programa:
+1. Execute o programa:
    ```sh
-   go build -o programa
+   go run main.go
    ```
-2. Execute:
-   ```sh
-   ./programa
-   ```
-3. Selecione a opção desejada digitando o número correspondente e siga as instruções na tela.
+2. siga as instruções para rodar o programa.
 
 ---
